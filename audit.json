@@ -1,0 +1,16 @@
+{
+  "parent_sha256": "a0457b13f2064ae18beca303cce1186a7840cd82a5e35c580fae90e6823a6163",
+  "sha256": "23dc4a72d2ad80ecde28e1d1961f729cbd96d925e56c44946caec0f58218e1ab",
+  "bytes": 5450437280,
+  "parameters": 26266852864,
+  "tensors": 851,
+  "identical_tensors": 848,
+  "changed_scale_headers": {
+    "blk.61.ffn_down.weight": 47866,
+    "blk.62.ffn_down.weight": 47450
+  },
+  "changed_ternary_entries": {
+    "727": 60,
+    "71093": 52
+  }
+}
